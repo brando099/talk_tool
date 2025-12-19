@@ -19,20 +19,20 @@ def send_text_message(
         channel_type: int = GLOBAL_CONFIG.default_channel_type,
 ):
     """构造并发送文本消息。"""
-    # msg = {
-    #     "content": content,
-    #     "type": 1,
-    #     "mention": {},
-    #     "entities": [],
-    # }
-
     msg = {
-        "width": 1440,
-        "height": 1440,
-        "url": "file/preview/chat/2/b6e2232835024a3bbf97742d44ee1f97/2317f0e429627f987b20c2148c42eede.jpg",
-        "size": 74326,
-        "isOriginalImage": True,
-        "type": 2}
+        "content": content,
+        "type": 1,
+        "mention": {},
+        "entities": [],
+    }
+
+    # msg = {
+    #     "width": 1440,
+    #     "height": 1440,
+    #     "url": "file/preview/chat/2/b6e2232835024a3bbf97742d44ee1f97/2317f0e429627f987b20c2148c42eede.jpg",
+    #     "size": 74326,
+    #     "isOriginalImage": True,
+    #     "type": 2}
 
     channel = {
         "channelID": channel_id,

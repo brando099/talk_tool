@@ -18,18 +18,18 @@ def main():
     # 1. 扫码登录
     api_client = UuutalkApiClient()
 
-    # logger.info("开始扫码登录流程...")
-    # login_resp = api_client.run_qr_login_flow()
-    # logger.info("登录成功,login_resp: %s", login_resp)
+    logger.info("开始扫码登录流程...")
+    login_resp = api_client.run_qr_login_flow()
+    logger.info("登录成功,login_resp: %s", login_resp)
 
     login_resp = {
-        'app_id': '', 
-        'avatar': 'users/88d0888477c54cf9b128cefc0ad8dc71/avatar', 
-        'im_pub_key': '', 
-        'name': '狂野山峰', 
-        'short_no': '1U1WXZQLVC', 
-        'token': '3f27cfa6702d4d33a2bb9a87bf62448c', 
-        'uid': '88d0888477c54cf9b128cefc0ad8dc71', 
+        'app_id': '',
+        'avatar': 'users/88d0888477c54cf9b128cefc0ad8dc71/avatar',
+        'im_pub_key': '',
+        'name': '狂野山峰',
+        'short_no': '1U1WXZQLVC',
+        'token': '3f27cfa6702d4d33a2bb9a87bf62448c',
+        'uid': '88d0888477c54cf9b128cefc0ad8dc71',
         'username': '008618617150740'
         }
 

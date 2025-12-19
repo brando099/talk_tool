@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 import ctypes
 import json
 import time
@@ -20,7 +22,7 @@ except ImportError:  # pragma: no cover - 提示用户安装依赖
     qrcode = None
 
 
-BASE_URL = "https://api.uuutalk.cc/v1"
+BASE_URL = "https://apii.uuutalk.cc/v1"
 WEB_ORIGIN = "https://web.uuutalk.co"
 logger = get_logger(__name__)
 
