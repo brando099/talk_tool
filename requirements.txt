@@ -1,0 +1,7 @@
+cryptography
+pycryptodome
+qrcode
+requests
+wasmtime
+websocket-client
+pytest

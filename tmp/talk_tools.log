@@ -1,0 +1,22 @@
+[2025-11-22 16:54:05,582] INFO __main__: 开始扫码登录流程...
+[2025-11-22 16:54:05,738] DEBUG urllib3.connectionpool: Starting new HTTPS connection (1): api.uuutalk.cc:443
+[2025-11-22 16:54:05,912] DEBUG urllib3.connectionpool: https://api.uuutalk.cc:443 "GET /v1/user/loginuuid HTTP/1.1" 200 None
+[2025-11-22 16:54:16,030] DEBUG urllib3.connectionpool: https://api.uuutalk.cc:443 "GET /v1/user/loginstatus?uuid=eeb22d84da684937a55ac838e990f644 HTTP/1.1" 200 None
+[2025-11-22 16:54:28,154] DEBUG urllib3.connectionpool: https://api.uuutalk.cc:443 "GET /v1/user/loginstatus?uuid=eeb22d84da684937a55ac838e990f644 HTTP/1.1" 200 None
+[2025-11-22 16:54:40,252] DEBUG urllib3.connectionpool: https://api.uuutalk.cc:443 "GET /v1/user/loginstatus?uuid=eeb22d84da684937a55ac838e990f644 HTTP/1.1" 200 None
+[2025-11-22 16:54:52,358] DEBUG urllib3.connectionpool: https://api.uuutalk.cc:443 "GET /v1/user/loginstatus?uuid=eeb22d84da684937a55ac838e990f644 HTTP/1.1" 200 None
+[2025-11-22 16:55:04,451] DEBUG urllib3.connectionpool: https://api.uuutalk.cc:443 "GET /v1/user/loginstatus?uuid=eeb22d84da684937a55ac838e990f644 HTTP/1.1" 200 None
+[2025-11-22 16:55:06,546] DEBUG urllib3.connectionpool: https://api.uuutalk.cc:443 "GET /v1/user/loginstatus?uuid=eeb22d84da684937a55ac838e990f644 HTTP/1.1" 200 20
+[2025-11-22 17:21:28,629] INFO __main__: 开始扫码登录流程...
+[2025-11-22 17:21:28,781] DEBUG talk_tools.services.uutalk_api: sign inputs: a=, timestamp=1763803288869, nonce=f382c3bb-7f34-434a-b416-08e03ace2669, token=, signature=QYeOkFY62XhIAnSsSae43bgMVm8i3&@>(RZHt1#lGUJ7cTL(wQcH>XCKs4H~n&ZhY4V#
+[2025-11-22 17:21:28,790] DEBUG urllib3.connectionpool: Starting new HTTPS connection (1): api.uuutalk.cc:443
+[2025-11-22 17:21:28,997] DEBUG urllib3.connectionpool: https://api.uuutalk.cc:443 "GET /v1/user/loginuuid HTTP/1.1" 200 None
+[2025-11-22 17:21:29,000] INFO talk_tools.services.uutalk_api: loginuuid status=200
+[2025-11-22 17:21:29,000] INFO talk_tools.services.uutalk_api: 获取到登录 UUID: 076a990b225a4eda82e17d6def9bb732
+[2025-11-22 17:21:29,000] INFO talk_tools.services.uutalk_api: 控制台输出二维码，请扫码
+[2025-11-22 17:21:29,017] INFO talk_tools.services.uutalk_api: 二维码输出完毕
+[2025-11-22 17:21:29,018] DEBUG talk_tools.services.uutalk_api: sign inputs: a=uuid=076a990b225a4eda82e17d6def9bb732, timestamp=1763803289257, nonce=a9364cc7-39c0-4d57-8bc5-3e02c08d2c47, token=, signature=jSn8G8ps~FGb>D(9st&2XP#+)<MXY~vM0f&~oL6pK~+uXsr9EG&QhLHSxFhQ)k6@HST4
+[2025-11-22 17:21:39,118] DEBUG urllib3.connectionpool: https://api.uuutalk.cc:443 "GET /v1/user/loginstatus?uuid=076a990b225a4eda82e17d6def9bb732 HTTP/1.1" 200 None
+[2025-11-22 17:21:39,120] INFO talk_tools.services.uutalk_api: loginstatus status=200
+[2025-11-22 17:21:39,120] INFO talk_tools.services.uutalk_api: 当前扫码状态: waitScan
+[2025-11-22 17:21:41,128] DEBUG talk_tools.services.uutalk_api: sign inputs: a=uuid=076a990b225a4eda82e17d6def9bb732, timestamp=1763803301365, nonce=a6d1acce-febc-4814-959a-2de7ef011200, token=, signature=BTR8tolxwj~4&ky&z3<HUlvSbM@>@0ui~L5XBEU&QEDbUTl4y6WWYMxYjTG7G<ft7H+&

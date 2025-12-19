@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "talk-tools"
+version = "0.1.0"
+description = "轻量 Agent 工具集示例项目。"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Talk Tools Maintainers" }]
+dependencies = [
+    "cryptography",
+    "pycryptodome",
+    "qrcode",
+    "requests",
+    "wasmtime",
+    "websocket-client",
+]
+
+[project.scripts]
+talk-tools = "talk_tools.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
